@@ -8,6 +8,7 @@ CREAT A TABLE Emprasas(
 );
 
  INSERT INTO Empresas VALUES (1, "PADARIA Pão de mel", "Padarias e Confeitarias", "av.29 de abril", 1017,centro NULL);
- INSERT INTO Empresas VALUES (2, "R. Otaviano henrique de Carvalho", 1980, "cohapar", "Guaratuba - PR", "83280-000", (41) 99597-3518);
- INSERT INTO Empresas VALUES (3,"Jubuleu Embalagens", "av. Paraná", 966, "Vila Esperança", "Guaratuba - PR", 83280-000,(41)
+ INSERT INTO Empresas VALUES (2, "R. Otaviano henrique de Carvalho", 1980, "cohapar", "Guaratuba - PR", "83280-000", (41)99597-3518);
+ INSERT INTO Empresas VALUES (3,"Jubuleu Embalagens", "av. Paraná", 966, "Vila Esperança", "Guaratuba - PR", 83280-000,(41)3472-4934);
  
+
